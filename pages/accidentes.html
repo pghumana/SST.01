@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accidentes</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<section class="pagina-accidentes">
+
+<div class="titulo">
+
+    <h1>
+        <i class="fa-solid fa-kit-medical"></i>
+        Accidente de Trabajo y Enfermedad Laboral
+    </h1>
+
+    <p>
+        Conoce las definiciones, prestaciones y el procedimiento para reportar un accidente laboral.
+    </p>
+
+</div>
+
+<div class="grid-funciones">
+
+    <div class="funcion-card">
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        <h3>Accidente Laboral</h3>
+
+        <p>
+            Es un suceso repentino que ocurre durante la jornada laboral o en el desempeño de funciones relacionadas con el trabajo.
+        </p>
+
+    </div>
+
+    <div class="funcion-card">
+
+        <i class="fa-solid fa-heart-pulse"></i>
+
+        <h3>Enfermedad Laboral</h3>
+
+        <p>
+            Enfermedad contraída por la exposición prolongada a factores de riesgo inherentes a la actividad laboral.
+        </p>
+
+    </div>
+
+</div>
+
+<div class="info-principal">
+
+    <h1>
+        <i class="fa-solid fa-circle-info"></i>
+        Ejemplos de Enfermedad Laboral
+    </h1>
+
+    <ul class="lista-sst">
+
+        <li>Dolencias por posiciones prolongadas.</li>
+
+        <li>Lesiones por movimientos repetitivos.</li>
+
+        <li>Pérdida auditiva por exposición constante al ruido.</li>
+
+    </ul>
+
+</div>
+
+<div class="info-principal">
+
+    <h2>
+        <i class="fa-solid fa-circle-info"></i>
+        ¿Qué son las prestaciones asistenciales?
+    </h2>
+
+    <p>
+        Son los servicios de salud a los que tiene derecho
+        un trabajador en el momento de sufrir un accidente
+        de trabajo o una enfermedad laboral. Estas incluyen:
+    </p>
+
+</div>
+
+<h2 class="subtitulo">
+    Prestaciones al Trabajador
+</h2>
+
+<div class="grid-funciones">
+
+    <div class="funcion-card">
+
+        <i class="fa-solid fa-user-doctor"></i>
+
+        <h3>Prestaciones Asistenciales</h3>
+
+
+        <p>
+         Asistencia médica, hospitalización, medicamentos, diagnóstico y tratamiento.
+        </p>
+
+    </div>
+
+    <div class="funcion-card">
+
+        <i class="fa-solid fa-money-bill-wave"></i>
+
+        <h3>Prestaciones Económicas</h3>
+
+        <p>
+            Incapacidad temporal, indemnización, pensión de invalidez, sobrevivientes y auxilio funerario.
+        </p>
+
+    </div>
+
+</div>
+
+<h2 class="subtitulo">
+    ¿Cómo Reportar un Accidente de Trabajo?
+</h2>
+
+<div class="timeline">
+
+    <div class="timeline-item">
+
+        <div class="timeline-numero">1</div>
+
+        <div class="timeline-content">
+
+            <h3>Informar al Jefe Directo</h3>
+
+            <p>
+                Reportar el incidente o accidente inmediatamente después de ocurrido.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="timeline-item">
+
+        <div class="timeline-numero">2</div>
+
+        <div class="timeline-content">
+
+            <h3>Informar a SST y Gestión Humana</h3>
+
+            <p>
+                Comunicar el evento a los responsables institucionales.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="timeline-item">
+
+        <div class="timeline-numero">3</div>
+
+        <div class="timeline-content">
+
+            <h3>Dirigirse a la IPS</h3>
+
+            <p>
+                Acudir a la IPS más cercana de ARL SURA para recibir atención.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    </div>
+     <div class="botones">
+    <a href="copasst.html" class="btn">
+        ← Anterior
+    </a>
+
+    <a href="actos-inseguros.html" class="btn">
+        Siguiente →
+    </a>
+
+</div>
+</section>
+
+</body>
+
+</html>
+
+<style>
+
+.pagina-accidentes{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+    font-family:'Poppins',sans-serif;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.titulo h1{
+    color:#16a34a;
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.titulo p{
+    font-size:1.1rem;
+    color:#2d343d;
+    max-width:700px;
+    margin:auto;
+}
+
+.grid-funciones{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin:40px 0;
+}
+
+.funcion-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.funcion-card:hover{
+    transform:translateY(-5px);
+}
+
+.funcion-card i{
+    font-size:40px;
+    color:#16a34a;
+    margin-bottom:15px;
+}
+
+.funcion-card h3{
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.funcion-card p{
+    color:#3b4450;
+    line-height:1.7;
+}
+
+.info-principal{
+    background:#f8fafc;
+    padding:30px;
+    border-radius:20px;
+    margin:40px 0;
+}
+
+.info-principal h2{
+    color:#16a34a;
+    margin-bottom:20px;
+}
+
+.lista-sst{
+    padding-left:25px;
+}
+
+.lista-sst li{
+    margin-bottom:12px;
+    line-height:1.8;
+}
+
+.subtitulo{
+    text-align:center;
+    color:#16a34a;
+    margin:50px 0 30px;
+    font-size:2rem;
+}
+
+.timeline{
+    max-width:900px;
+    margin:40px auto;
+}
+
+.timeline-item{
+    display:flex;
+    gap:25px;
+    margin-bottom:30px;
+    align-items:flex-start;
+}
+
+.timeline-numero{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#16a34a;
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+}
+
+.timeline-content{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    flex:1;
+}
+
+.timeline-content h3{
+    color:#16a34a;
+    margin-bottom:10px;
+}
+
+.timeline-content p{
+    color:#2a313a;
+    line-height:1.7;
+}
+
+.botones{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+
+}
+
+.btn{
+
+    text-decoration:none;
+    background:#16a34a;
+    color:white;
+    padding:15px 25px;
+    border-radius:12px;
+    font-weight:600;
+
+}
+
+.btn:hover{
+
+    background:#15803d;
+
+}
+
+@media(max-width:768px){
+
+.timeline-item{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.timeline-content{
+    width:100%;
+}
+
+.titulo h1{
+    font-size:2rem;
+}
+
+}
+
+</style>

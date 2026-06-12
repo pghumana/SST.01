@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Curso Finalizado</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <section class="finalizado">
+
+        <div class="final-card">
+
+            <i class="fas fa-trophy trofeo"></i>
+
+            <h1>¡Felicidades!</h1>
+
+            <h2>Has finalizado el curso exitosamente</h2>
+
+            <p>
+                Gracias por llegar hasta aquí y completar cada una de las actividades propuestas.
+            </p>
+
+            <p>
+                Esperamos que los conocimientos adquiridos te permitan desempeñar tus funciones
+                de manera más segura, eficiente y responsable.
+            </p>
+
+            <p>
+                Recuerda que el aprendizaje es un proceso continuo y que cada nuevo conocimiento
+                fortalece tu crecimiento personal y profesional.
+            </p>
+
+            <div class="mensaje-final">
+                <i class="fas fa-star"></i>
+                <span>Tu compromiso con el aprendizaje marca la diferencia.</span>
+            </div>
+
+            <a href="../index.html" class="btn-final">
+                Volver al inicio
+            </a>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
+
+<style>
+    /* ==========================
+   PÁGINA FINALIZADO
+========================== */
+
+.finalizado {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+}
+
+.final-card {
+    max-width: 800px;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    animation: aparecer 1s ease;
+}
+
+.trofeo {
+    font-size: 70px;
+    color: #f4b400;
+    margin-bottom: 20px;
+}
+
+.final-card h1 {
+    font-size: 3rem;
+    color: #0d47a1;
+    margin-bottom: 10px;
+}
+
+.final-card h2 {
+    color: #444;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.final-card p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.mensaje-final {
+    margin: 30px 0;
+    padding: 15px;
+    background: #e8f5e9;
+    border-left: 5px solid #4caf50;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.mensaje-final i {
+    margin-right: 10px;
+}
+
+.btn-final {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 30px;
+    background: #0d47a1;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-final:hover {
+    background: #1565c0;
+    transform: translateY(-2px);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>

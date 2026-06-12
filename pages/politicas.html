@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Políticas SST</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<section class="pagina">
+
+    <div class="titulo">
+
+        <h1>
+            <i class="fa-solid fa-file-shield"></i>
+            Políticas SST
+        </h1>
+
+        <p>
+            Conoce las políticas institucionales relacionadas con la
+            Seguridad y Salud en el Trabajo.
+        </p>
+
+    </div>
+
+    <!-- POLÍTICA SST -->
+
+    <div class="acordeon">
+
+        <div class="acordeon-header">
+
+            <h3>
+                <i class="fa-solid fa-shield-heart"></i>
+                Política de Seguridad y Salud en el Trabajo
+            </h3>
+
+            <i class="fa-solid fa-plus"></i>
+
+        </div>
+
+        <div class="acordeon-content">
+
+            <p>
+
+                El Colegio San Ignacio de Loyola cuenta con una
+                POLÍTICA DE SEGURIDAD Y SALUD EN EL TRABAJO,
+                con la cual asume un compromiso con el cumplimiento
+                de todos los acuerdos, obligaciones y requisitos
+                regulatorios y normativos vigentes, con el fin de
+                prevenir y controlar los peligros que puedan
+                desencadenar incidentes, accidentes y enfermedades
+                laborales en el desarrollo de la misión de cada
+                compañero apostólico, sin importar el tipo de
+                contratación.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ACOSO -->
+
+    <div class="acordeon">
+
+        <div class="acordeon-header">
+
+            <h3>
+                <i class="fa-solid fa-users"></i>
+                Política de Prevención de Discriminación,
+                Violencia y Acoso Sexual
+            </h3>
+
+            <i class="fa-solid fa-plus"></i>
+
+        </div>
+
+        <div class="acordeon-content">
+
+            <p>
+
+                También estamos comprometidos con mantener un
+                entorno de trabajo agradable, diverso, inclusivo,
+                saludable y seguro, por lo cual se rechaza todo
+                tipo de violencia, discriminación, acoso laboral
+                y sexual en cualquiera de sus manifestaciones,
+                estableciendo parámetros en la Política de
+                Prevención de Discriminación, Violencia y
+                Acoso Sexual.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- TABACO -->
+
+    <div class="acordeon">
+
+        <div class="acordeon-header">
+
+            <h3>
+                <i class="fa-solid fa-ban"></i>
+                Política de Prevención del Consumo de Tabaco,
+                Alcohol y Sustancias Psicoactivas
+            </h3>
+
+            <i class="fa-solid fa-plus"></i>
+
+        </div>
+
+        <div class="acordeon-content">
+
+            <p>
+
+                En el marco de la promoción de hábitos y estilos
+                de vida saludable también se establece una Política
+                de Prevención de Consumo de Tabaco, Alcohol y
+                Sustancias Psicoactivas, incentivando una cultura
+                del autocuidado y la concientización sobre los
+                efectos nocivos del consumo de estas sustancias.
+
+            </p>
+
+            <p>
+
+                Encuéntralas en la página web institucional y en
+                las carteleras informativas.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="botones">
+
+        <a href="../index.html" class="btn">
+            ← Inicio
+        </a>
+
+        <a href="responsabilidades.html" class="btn">
+            Siguiente →
+        </a>
+
+    </div>
+
+</section>
+
+</body>
+</html>
+
+ <style>
+
+        *{
+
+            font-family:Arial, Helvetica, sans-serif
+
+        }        
+
+
+        .pagina{
+
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+            padding:50px 0;
+
+        }
+
+        .titulo{
+
+            text-align:center;
+            margin-bottom:40px;
+
+        }
+
+        .titulo h1{
+
+            color:#16a34a;
+            margin-bottom:10px;
+
+        }
+
+        .acordeon{
+
+            background:white;
+            margin-bottom:20px;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+        }
+
+        .acordeon-header{
+
+            padding:25px;
+            cursor:pointer;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+
+            background:#fff;
+
+        }
+
+        .acordeon-header h3{
+
+            display:flex;
+            gap:12px;
+            align-items:center;
+
+        }
+
+        .acordeon-header i{
+
+            color:#16a34a;
+
+        }
+
+        .acordeon-content{
+
+            max-height:0;
+            overflow:hidden;
+            transition:.4s;
+
+        }
+
+        .acordeon-content p{
+
+            padding:0 25px 25px;
+            line-height:1.8;
+
+        }
+
+        .acordeon.active .acordeon-content{
+
+            max-height:500px;
+
+        }
+
+        .botones{
+
+            margin-top:40px;
+
+            display:flex;
+            justify-content:space-between;
+
+        }
+
+        .btn{
+
+            text-decoration:none;
+            padding:15px 25px;
+            border-radius:12px;
+            color:white;
+            background:#16a34a;
+            font-weight:600;
+
+        }
+
+    </style>
+
+<script>
+
+const acordeones =
+document.querySelectorAll(".acordeon");
+
+acordeones.forEach(item=>{
+
+    item.querySelector(".acordeon-header")
+    .addEventListener("click",()=>{
+
+        item.classList.toggle("active");
+
+    });
+
+});
+
+</script>
+
+</body>
+
+</html>
